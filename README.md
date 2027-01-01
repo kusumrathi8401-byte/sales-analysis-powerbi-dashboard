@@ -8,7 +8,7 @@ An interactive **Ecommerce Sales Analysis** project combining a Power BI dashboa
 | :--- | :--- |
 | `Sales_analysis.pbix` | Power BI Desktop report file |
 | `Ecommerce Sales Analysis.xlsx` | Source dataset (~9,995 rows) and supporting Excel analysis sheets |
-| `PROJECT_REPORT.md` | Detailed project report covering data model, KPIs, and methodology |
+| `PROJECT_REPORT.pdf` | Detailed project report covering data model, KPIs, and methodology |
 
 ## Dataset Overview
 
